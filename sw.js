@@ -1,4 +1,4 @@
-const C='trc-v'+'1141163',F='trc-fonts-1';
+const C='trc-v'+'1152204',F='trc-fonts-1';
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'].map(u=>new Request(u,{cache:'reload'})))));self.skipWaiting()});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(K=>Promise.all(K.filter(k=>k!==C&&k!==F).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 // يفتح فورًا من النسخة المحفوظة على الجهاز، ويجلب الأحدث في الخلفية (لا انتظار للإنترنت الضعيف)
